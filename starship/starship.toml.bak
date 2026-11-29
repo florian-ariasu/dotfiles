@@ -17,7 +17,7 @@ error_symbol = '[➜ :](bold red)'
 
 [git_branch]
 format = '[$symbol$branch (:$remote_branch)]($style)'
-symbol = ""
+symbol = " "
 style = "bold magenta"
 
 [git_status]
