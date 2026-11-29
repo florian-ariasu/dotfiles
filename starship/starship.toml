@@ -1,37 +1,33 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
 add_newline = false
+palette = "tokyo_night"
+command_timeout = 2000
 
 format = """$directory$character"""
-
-palette = "tokyo_night"
-
 right_format = """$all"""
-
-command_timeout = 2000
 
 [character]
 vicmd_symbol = "[N] >>>"
-success_symbol = '[➜ :](bold #9ece6a)'
-error_symbol = '[➜ :](bold #f7768e)'
+success_symbol = '[➜ :](bold green)'
+error_symbol = '[➜ :](bold red)'
 
 [directory.substitutions]
 '~/tests/starship-custom' = 'work-project'
 
 [git_branch]
 format = '[$symbol$branch (:$remote_branch)]($style)'
-symbol = " "
-style = "bold #bb9af7"
+symbol = ""
+style = "bold magenta"
+
+[git_status]
+style = "bold yellow"
 
 [aws]
-format = '[$symbol(profile: "$profile" )(\(region: $region\) )]($style)'
 disabled = true
-style = 'bold #7dcfff'
-symbol = " "
 
 [docker_context]
 disabled = true
-
-[git_status]
-style = "bold #e0af68"
 
 [palettes.tokyo_night]
 background = "#1a1b26"
