@@ -1,6 +1,6 @@
-theme = "Poimandres Darker"
+theme = "TokyoNight"
 font-size = 19
-cursor-color = #f087bd
+cursor-color = #7aa2f7
 
 # Window appearance
 window-decoration = true
@@ -19,4 +19,3 @@ background-blur-radius = 50
 # Behavior
 mouse-hide-while-typing = true
 macos-option-as-alt = true
-
