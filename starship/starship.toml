@@ -25,13 +25,16 @@ style = "bright-black"
 [git_status]
 format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)](218) ($ahead_behind$stashed)]($style)"
 style = "cyan"
-conflicted = "​"
-untracked = "​"
-modified = "​"
-staged = "​"
-renamed = "​"
-deleted = "​"
-stashed = "≡"
+conflicted = "="
+untracked  = "?"
+modified   = "!"      # or "●", "✎", ""
+staged     = "+"      # or "✔", ""
+renamed    = "»"
+deleted    = "✘"
+stashed    = "≡"
+ahead      = "⇡${count}"
+behind     = "⇣${count}"
+diverged   = "⇕⇡${ahead_count}⇣${behind_count}"
 
 [git_state]
 format = '\([$state( $progress_current/$progress_total)]($style)\) '
