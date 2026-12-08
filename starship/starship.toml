@@ -1,52 +1,46 @@
-"$schema" = 'https://starship.rs/config-schema.json'
+format = """
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_state\
+$git_status\
+$cmd_duration\
+$line_break\
+$python\
+$character"""
 
-add_newline = false
-palette = "tokyo_night"
-command_timeout = 2000
-
-format = """$directory$character"""
-right_format = """$all"""
+[directory]
+style = "blue"
 
 [character]
-vicmd_symbol = "[N] >>>"
-success_symbol = '[➜ :](bold green)'
-error_symbol = '[➜ :](bold red)'
-
-[directory.substitutions]
-'~/tests/starship-custom' = 'work-project'
+success_symbol = "[❯](purple)"
+error_symbol = "[❯](red)"
+vimcmd_symbol = "[❮](green)"
 
 [git_branch]
-format = '[$symbol$branch (:$remote_branch)]($style)'
-symbol = " "
-style = "bold magenta"
+format = "[$branch]($style)"
+style = "bright-black"
 
 [git_status]
-style = "bold yellow"
+format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)](218) ($ahead_behind$stashed)]($style)"
+style = "cyan"
+conflicted = "​"
+untracked = "​"
+modified = "​"
+staged = "​"
+renamed = "​"
+deleted = "​"
+stashed = "≡"
 
-[aws]
-disabled = true
+[git_state]
+format = '\([$state( $progress_current/$progress_total)]($style)\) '
+style = "bright-black"
 
-[docker_context]
-disabled = true
+[cmd_duration]
+format = "[$duration]($style) "
+style = "yellow"
 
-[palettes.tokyo_night]
-background = "#1a1b26"
-foreground = "#c0caf5"
-
-black = "#15161e"
-red = "#f7768e"
-green = "#9ece6a"
-yellow = "#e0af68"
-blue = "#7aa2f7"
-magenta = "#bb9af7"
-cyan = "#7dcfff"
-white = "#a9b1d6"
-
-bright_black = "#414868"
-bright_red = "#f7768e"
-bright_green = "#9ece6a"
-bright_yellow = "#e0af68"
-bright_blue = "#7aa2f7"
-bright_magenta = "#bb9af7"
-bright_cyan = "#7dcfff"
-bright_white = "#c0caf5"
+[python]
+format = "[$virtualenv]($style) "
+style = "bright-black"
